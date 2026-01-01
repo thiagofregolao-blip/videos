@@ -1,0 +1,14 @@
+# Comandos para fazer push manualmente
+
+# 1. Configurar remote (se necessário)
+git remote set-url origin https://github.com/thiagofregolao-blip/HoloCine.git
+
+# 2. Verificar status
+git status
+
+# 3. Fazer push
+git push origin main
+
+# OU usar o script automático:
+./FAZER_PUSH.sh
+

@@ -1,0 +1,16 @@
+# Comandos para usar seu Fork - Copie e Cole
+
+# Opção 1: Mudar remote (MAIS RÁPIDO)
+git remote set-url origin https://github.com/thiagofregolao-blip/HoloCine.git
+git push origin main
+
+# OU usar o script automático:
+./MUDAR_PARA_FORK.sh
+
+# Opção 2: Se preferir clonar do zero
+cd ..
+mv HoloCine HoloCine-backup
+git clone https://github.com/thiagofregolao-blip/HoloCine.git
+cd HoloCine
+# Copiar arquivos do backup se necessário
+
