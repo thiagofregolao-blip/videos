@@ -1,0 +1,16 @@
+# Comandos Rápidos - Copie e Cole
+
+# 1. Criar banco
+createdb -U postgres holocine
+
+# 2. Instalar dependências
+pip install sqlalchemy psycopg2-binary
+
+# 3. Rodar servidor
+python3 server.py
+
+# 4. Testar
+curl http://localhost:8000/health
+
+# Pronto! Acesse: http://localhost:8000
+
